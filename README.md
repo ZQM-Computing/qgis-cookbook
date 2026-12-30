@@ -14,7 +14,7 @@
 
 ## Purpose and scope
 
-A **QGIS cookbook** — PyQGIS automation, processing scripts, and plugin patterns. QGIS 3.44.15 LTR runs on all three Windows nodes. This cookbook covers PyQGIS automation and processing; it complements qgis-resources, which covers QGIS resources, rather than duplicating it. It is intended for GIS developers who automate QGIS with Python. Validate each pattern against your own data, software versions, and operating environment before adopting it.
+A **QGIS cookbook** — PyQGIS automation, processing scripts, and plugin patterns. The fleet's recorded QGIS version is 3.44.15 LTR on Windows nodes; the current upstream LTR point release must be checked before installation. This cookbook covers PyQGIS automation and processing; it complements qgis-resources, which covers QGIS resources, rather than duplicating it. It is intended for GIS developers who automate QGIS with Python. Validate each pattern against your own data, software versions, and operating environment before adopting it.
 
 GIS developers who automate QGIS with Python.
 
@@ -34,8 +34,8 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 ## Prerequisites
 
-- QGIS 3.44.15 LTR
-- Python console and PyQGIS
+- QGIS 3.44 LTR (current point release; see installation guide)
+- Python console and PyQGIS bundled with the selected QGIS build
 - A sample project and layers
 
 ## Quickstart
